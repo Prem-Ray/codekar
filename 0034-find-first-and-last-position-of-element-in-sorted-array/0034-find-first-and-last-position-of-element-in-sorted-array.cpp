@@ -1,67 +1,45 @@
 class Solution {
 public:
+    int searchFirstPos(vector<int>&nums,int target){
+        int ans=nums.size();
+        int start=0 ;
+        int end=nums.size()-1;
 
-    int firstoccurence(vector<int>& nums, int target){
-        
-        int index = -1 ;
-
-        int start = 0;
-        int end = nums.size()-1 ;
-
-        while(start <= end){
-
-            int mid = start+(end-start)/2 ;
-
-            if(nums[mid] == target){
-                index = mid ;
-                end = mid-1 ;
-            }
-            else if(nums[mid] < target){
-                start = mid+1 ;
-            }
-            else{
-                end = mid-1 ;
+        while(start<=end){
+            int mid=start+(end-start)/2 ;
+            if(nums[mid]>=target){
+                if(target==nums[mid]) ans=mid ;
+                end=mid-1 ;
+            }else{
+                start=mid+1 ;
             }
         }
-        return index ;
-
+        return ans ;
     }
 
-    int secondoccurence(vector<int>& nums, int target){
-        
-        int index = -1 ;
-        
-        int start = 0;
-        int end = nums.size()-1 ;
+    int searchLastPos(vector<int>&nums,int target){
+        int ans=nums.size();
+        int start=0 ;
+        int end=nums.size()-1;
 
-        while(start <= end){
-
-            int mid = start+(end-start)/2 ;
-
-            if(nums[mid] == target){
-                index = mid ;
-                start = mid+1 ;
-            }
-            else if(nums[mid] < target){
-                start = mid+1 ;
-            }
-            else{
-                end = mid-1 ;
+        while(start<=end){
+            int mid=start+(end-start)/2 ;
+            if(nums[mid]<=target){
+                if(target==nums[mid]) ans=mid ;
+                start=mid+1 ;
+            }else{
+                end=mid-1;
             }
         }
-        return index ;
-
+        return ans ;
     }
 
     vector<int> searchRange(vector<int>& nums, int target) {
-       
-        int firstoccur = firstoccurence(nums,target) ;
-        int lastoccur =  secondoccurence(nums,target) ;
-
-        vector<int> ans ;
-        ans.push_back(firstoccur) ;
-        ans.push_back(lastoccur) ;
-
+        vector<int>ans={-1,-1} ;
+        int firstPos = searchFirstPos(nums,target);
+        int lastPos = searchLastPos(nums,target);
+        if(firstPos != nums.size()) ans[0]=firstPos;
+        if(lastPos != nums.size()) ans[1]=lastPos;
         return ans ;
     }
 };
