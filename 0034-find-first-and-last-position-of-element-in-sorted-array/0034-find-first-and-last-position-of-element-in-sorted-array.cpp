@@ -1,45 +1,57 @@
 class Solution {
 public:
-    int searchFirstPos(vector<int>&nums,int target){
-        int ans=nums.size();
-        int start=0 ;
-        int end=nums.size()-1;
+    int lowerBound(vector<int>&arr, int x) {
+		int start=0 ;
+		int end=arr.size()-1 ;
+		
+		int lb=arr.size();
+		
+		while(start<=end){
+		    int mid=start+(end-start)/2 ;
+		    
+		    if(arr[mid] >= x){
+		        lb=mid ;
+		        end=mid-1 ;
+		    }else{
+		        start=mid+1 ;
+		    }
+		}
+		
+		return lb ;
+	}
+	
 
-        while(start<=end){
-            int mid=start+(end-start)/2 ;
-            if(nums[mid]>=target){
-                if(target==nums[mid]) ans=mid ;
-                end=mid-1 ;
-            }else{
-                start=mid+1 ;
-            }
-        }
-        return ans ;
-    }
+    int upperBound(vector<int>&arr, int x) {
+		int start=0 ;
+		int end=arr.size()-1 ;
+		
+		int up=arr.size();
+		
+		while(start<=end){
+		    int mid=start+(end-start)/2 ;
+		    
+		    if(arr[mid] > x){
+		        up=mid ;
+		        end=mid-1 ;
+		    }else{
+		        start=mid+1 ;
+		    }
+		}
+		
+		return up ;
+	}
 
-    int searchLastPos(vector<int>&nums,int target){
-        int ans=nums.size();
-        int start=0 ;
-        int end=nums.size()-1;
+    vector<int> searchRange(vector<int>& arr, int x) {
 
-        while(start<=end){
-            int mid=start+(end-start)/2 ;
-            if(nums[mid]<=target){
-                if(target==nums[mid]) ans=mid ;
-                start=mid+1 ;
-            }else{
-                end=mid-1;
-            }
-        }
-        return ans ;
-    }
+        if(arr.size()==0) return {-1,-1};
 
-    vector<int> searchRange(vector<int>& nums, int target) {
-        vector<int>ans={-1,-1} ;
-        int firstPos = searchFirstPos(nums,target);
-        int lastPos = searchLastPos(nums,target);
-        if(firstPos != nums.size()) ans[0]=firstPos;
-        if(lastPos != nums.size()) ans[1]=lastPos;
-        return ans ;
+        int lb = lowerBound(arr, x);
+		if(lb==arr.size() || arr[lb]!=x){
+		    return {-1,-1} ;
+		}
+		
+		int up = upperBound(arr, x);
+		
+		return {lb,up-1} ;
     }
 };
