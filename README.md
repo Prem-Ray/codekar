@@ -287,4 +287,8 @@ Collection of LeetCode and Geekforgeeks questions to ace the coding interview
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Prem-Ray/codekar/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Prem-Ray/codekar/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
