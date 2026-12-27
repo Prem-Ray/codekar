@@ -10,6 +10,7 @@ Collection of LeetCode and Geekforgeeks questions to ace the coding interview
 | [0018-4sum](https://github.com/Prem-Ray/codekar/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Prem-Ray/codekar/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Prem-Ray/codekar/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Prem-Ray/codekar/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Prem-Ray/codekar/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Prem-Ray/codekar/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Prem-Ray/codekar/tree/master/0125-valid-palindrome) |
@@ -100,6 +101,7 @@ Collection of LeetCode and Geekforgeeks questions to ace the coding interview
 | [0015-3sum](https://github.com/Prem-Ray/codekar/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Prem-Ray/codekar/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Prem-Ray/codekar/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Prem-Ray/codekar/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Prem-Ray/codekar/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Prem-Ray/codekar/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Prem-Ray/codekar/tree/master/0035-search-insert-position) |
