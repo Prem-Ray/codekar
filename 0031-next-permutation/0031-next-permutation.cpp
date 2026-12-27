@@ -22,12 +22,11 @@ public:
         for (int i = nums.size() - 1; i >= pivot+1; i--) {
             if (nums[i] > nums[pivot]) {
                 swap(nums[pivot], nums[i]);
-                reverse(nums.begin()+pivot+1, nums.end());
                 break;
             }
         }
 
         // reverse the suffix part of pivot index
-        // reverse(nums.begin()+pivot+1, nums.end());
+        reverse(nums.begin()+pivot+1, nums.end());
     }
 };
