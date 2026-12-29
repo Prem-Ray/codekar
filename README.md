@@ -304,4 +304,8 @@ Collection of LeetCode and Geekforgeeks questions to ace the coding interview
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Prem-Ray/codekar/tree/master/0075-sort-colors) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Prem-Ray/codekar/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
