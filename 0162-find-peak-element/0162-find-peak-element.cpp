@@ -1,12 +1,8 @@
 class Solution {
 public:
     int findPeakElement(vector<int>& nums) {
-
-        // if one element present that is our peak element
-        if (nums.size() == 1)
-            return 0;
-            
-        if(nums[0] > nums[1]) return 0;
+  
+        if(nums.size() == 1 || nums[0] > nums[1]) return 0;
 
         if(nums[nums.size() - 2] < nums[nums.size() - 1]) return nums.size() - 1;
 
